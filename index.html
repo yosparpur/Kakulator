@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kalkulator Web Aplikasi</title>
+    <!-- fonts-google: sora, poppins -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@700&family=Sora:wght@700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <section class="calc">
+        <div class="calc__wrapper">
+            <div class="calc__wrapper__2">
+                <div class="calc__wrapper__3">
+                    <input class="calc__input calc__screen" readonly />
+                    <div class="calc__wrapper__btn">
+                        <div class="calc__row">
+                            <input type="button" class="calc__btn calc__btn__top__left__rounded all__clear" value="C" />
+                            <input type="button" class="calc__btn percent__sign" value="%" />
+                            <input type="button" class="calc__btn plus__minus__sign" value="+/-" />
+                            <input type="button" class="calc__btn calc__btn__top__right__rounded operand" value="X" />
+                        </div>
+                        <div class="calc__row">
+                            <input type="button" class="calc__btn number" value="7" />
+                            <input type="button" class="calc__btn number" value="8" />
+                            <input type="button" class="calc__btn number" value="9" />
+                            <input type="button" class="calc__btn operand" value="/" />
+                        </div>
+                        <div class="calc__row">
+                            <input type="button" class="calc__btn number" value="4" />
+                            <input type="button" class="calc__btn number" value="5" />
+                            <input type="button" class="calc__btn number" value="6" />
+                            <input type="button" class="calc__btn operand" value="+" />
+                        </div>
+                        <div class="calc__row">
+                            <input type="button" class="calc__btn number" value="1" />
+                            <input type="button" class="calc__btn number" value="2" />
+                            <input type="button" class="calc__btn number" value="3" />
+                            <input type="button" class="calc__btn operand" value="-" />
+                        </div>
+                        <div class="calc__row">
+                            <input type="button" class="calc__btn calc__btn__bottom__left__rounded nol" value="0" />
+                            <input type="button" class="calc__btn decimal" value="." />
+                            <input type="button"
+                                class="calc__btn calc__btn__w-50 calc__btn__bottom__right__rounded equal__sign"
+                                value="=" />
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <footer>
+        created by Mr Yosua 🧡
+    </footer>
+    <script src="script.js"></script>
+</body>
+
+</html>
